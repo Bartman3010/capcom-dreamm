@@ -10,8 +10,8 @@ Supported Games:
 |Mega Man X4 / Rockman X4|Windows 95|US, EU, JP, JP Demo|Playable|
 |Mega Man X5 / Rockman X5|Windows 95|US, JP|Playable (With Minor Issues)|
 |Resident Evil / Biohazard|Windows 95|US|Not Compatible|
-|Resident Evil 2/ Biohazard 2|Windows 95|US-EN, EU-EN, FR, GE, IT, SP, Traditional-CH, Simplified-CH, JP|
-|Resident Evil 3: NEMESIS / Biohazard 3: LAST ESCAPE|Windows 95|US, JP|
+|Resident Evil 2/ Biohazard 2|Windows 95|US-EN, EU-EN, FR, GE, IT, SP, Traditional-CH, Simplified-CH, JP|Not Compatible|
+|Resident Evil 3: NEMESIS / Biohazard 3: LAST ESCAPE|Windows 95|US, JP|Not Compatible|
 |Street Fighter|MS-DOS|US|Playable|
 |Street Fighter II The World Warrior|MS-DOS|US|Playable (Need Copy Protection Support)|
 |Street Fighter Alpha / ZERO Warrior's Dreams|Windows 95|US, JP|Playable|
