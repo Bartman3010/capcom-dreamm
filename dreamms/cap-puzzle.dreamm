@@ -34,6 +34,7 @@ end
 //
 REGISTRY = [[[$(CRLF)
     REGEDIT4
+	[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\MediaResources\Joystick\Joystick\CurrentJoystickSettings]
     [HKEY_LOCAL_MACHINE\Software\Capcom\w_spf2x]
     "CD_ROM"="D:\\"
     "DSETUP"="DIRECTX3_SETUP_OK"
@@ -68,14 +69,8 @@ config[gameresolution]:
 end
 
 //
-// video configuration
+// English CD US
 //
-config[video]:
-    title = Video Configuration
-    option[window]:  name = Cropped to Window; wincrop = true; priority = 1
-    option[desktop]: name = Full Desktop;      wincrop = false
-end
-
 game[pc-cd-en]:
     name = English CD
     anchorfile = EXEC_ST.EXE

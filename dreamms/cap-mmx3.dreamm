@@ -32,15 +32,6 @@ script[cdlabel-init]:
         drive_set_label("D", "$$(CDLABEL)");
     ]]]
 end
-//
-// video configuration
-//
-config[video]:
-    title = Video Configuration
-    option[window]:  name = Cropped to Window; wincrop = true; priority = 1
-    option[desktop]: name = Full Desktop;      wincrop = false
-end
-
 
 //
 // Registry

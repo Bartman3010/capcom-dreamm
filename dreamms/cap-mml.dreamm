@@ -10,6 +10,7 @@ rootpath = C:\Megaman
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 95
 winres = 640x480x16
+filter = nonlucas, capcom, mega man, rockman
 EXENAME = megaman
 
 //
@@ -337,6 +338,9 @@ game[pc-cd-en]:
 	
 end
 
+//
+// Rockman Dash CD Japanese
+//
 game[pc-cd-jp]:
 	name = Japanese CD
 	anchorfile = rockman.exe
@@ -736,6 +740,411 @@ game[pc-cd-jp]:
 	EXENAME = rockman
 		
 	locale = ja-JP
+	
+end
+
+//
+// Mega Man Legends CD Korean
+//
+game[pc-cd-kr]:
+	name = Korean CD
+	anchorfile = rockman.exe
+	imports = pc-cd-en
+    file[]: crc = 4d2eee3b; size =       334; name = layout.bin  // replaces c260a1b1/334
+    file[]: crc = 2293a00d; size =    569804; name = Dat\INIT_DAT.BIN  // replaces f2e83b69/208380
+    file[]: crc = f684c301; size =     66096; name = Dat\MAP_A1.BIN  // replaces 1c01d452/66096
+    file[]: crc = 6c6a590c; size =     66096; name = Dat\MAP_A2.BIN  // replaces b76f7497/66096
+    file[]: crc = f684c301; size =     66096; name = Dat\MAP_B1.BIN  // replaces f3cca7c5/66096
+    file[]: crc = 6c6a590c; size =     66096; name = Dat\MAP_B2.BIN  // replaces 58a20700/66096
+    file[]: crc = fa73024b; size =     66096; name = Dat\MAP_B3.BIN  // replaces 1cfd58f2/66096
+    file[]: crc = 675f3098; size =    209798; name = Dat\ST00_01.BIN  // replaces 5727df31/209865
+    file[]: crc = 210b8e2f; size =    203215; name = Dat\ST00_02.BIN  // replaces e54c9a61/203361
+    file[]: crc = 60f6328b; size =    487102; name = Dat\ST01.BIN  // replaces b3d3f1e3/290038
+    file[]: crc = 09591ef1; size =    656987; name = Dat\ST03_00.BIN  // replaces 89750f12/657675
+    file[]: crc = 223947be; size =    523270; name = Dat\ST03_00B.BIN  // replaces 63ef4304/523949
+    file[]: crc = 48ebb42c; size =    561822; name = Dat\ST03_00C.BIN  // replaces a4d1cbef/562501
+    file[]: crc = f429e19e; size =    526819; name = Dat\ST03_00D.BIN  // replaces 78676bef/527507
+    file[]: crc = 37afdc30; size =     77402; name = Dat\ST03_03.BIN  // replaces bc188ba0/78081
+    file[]: crc = e5b9d8d8; size =    202159; name = Dat\ST03_05.BIN  // replaces c9444602/202243
+    file[]: crc = e625ebe0; size =    436161; name = Dat\ST03_06.BIN  // replaces 4b24aeb7/436439
+    file[]: crc = 9e6cab53; size =    500542; name = Dat\ST03_07.BIN  // replaces 5514a5c9/500859
+    file[]: crc = 0f365966; size =    251074; name = Dat\ST03_08.BIN  // replaces 326b8886/251116
+    file[]: crc = 985cfafc; size =    700637; name = Dat\ST04_00.BIN  // replaces d238fbb5/701287
+    file[]: crc = 73adc1fc; size =    563557; name = Dat\ST04_00B.BIN  // replaces dcb342f1/564207
+    file[]: crc = 3a82591f; size =    618772; name = Dat\ST04_00C.BIN  // replaces 8139bfe3/619377
+    file[]: crc = 07592413; size =    619560; name = Dat\ST04_00D.BIN  // replaces bd1fe148/620165
+    file[]: crc = 5d397a76; size =    630084; name = Dat\ST04_00E.BIN  // replaces 76071113/630689
+    file[]: crc = 0d51621d; size =    694564; name = Dat\ST04_00F.BIN  // replaces 4f3ea275/695169
+    file[]: crc = 173470d5; size =    303884; name = Dat\ST04_01.BIN  // replaces 03fc78a8/304895
+    file[]: crc = beb3dab3; size =    281667; name = Dat\ST04_02.BIN  // replaces 0bef84f1/281868
+    file[]: crc = d029620d; size =    201872; name = Dat\ST04_03.BIN  // replaces 33be5918/202214
+    file[]: crc = f7dc03dd; size =    274248; name = Dat\ST04_04.BIN  // replaces 4b404561/274241
+    file[]: crc = c2e7179e; size =    357802; name = Dat\ST04_05.BIN  // replaces 83281c46/357889
+    file[]: crc = 9761e1e8; size =    652979; name = Dat\ST05_00.BIN  // replaces d2c24dc9/653754
+    file[]: crc = f77d7140; size =    592247; name = Dat\ST05_00B.BIN  // replaces 45834e18/593022
+    file[]: crc = 1e598855; size =    286995; name = Dat\ST05_00C.BIN  // replaces edc79e60/288183
+    file[]: crc = 6f9896e1; size =    632279; name = Dat\ST05_00D.BIN  // replaces 512e98fb/633054
+    file[]: crc = 7b12841f; size =    662653; name = Dat\ST05_00E.BIN  // replaces e5d6fd01/664631
+    file[]: crc = 548f0d91; size =    671145; name = Dat\ST05_00F.BIN  // replaces ca6a4c99/673123
+    file[]: crc = 6048d3c2; size =    682797; name = Dat\ST05_00G.BIN  // replaces 3e21a60a/684775
+    file[]: crc = 51433fee; size =    694509; name = Dat\ST05_00H.BIN  // replaces 8f018cf1/696487
+    file[]: crc = e51ae20b; size =    677109; name = Dat\ST05_00I.BIN  // replaces f3afebc7/679087
+    file[]: crc = 32f5258f; size =    638077; name = Dat\ST05_00J.BIN  // replaces e83b8bbc/639512
+    file[]: crc = ae37c19d; size =    886537; name = Dat\ST05_01.BIN  // replaces 7e2dc436/886646
+    file[]: crc = 9325cd8a; size =    428149; name = Dat\ST05_02.BIN  // replaces 2f045cd1/429548
+    file[]: crc = f632fb6e; size =    504109; name = Dat\ST05_04.BIN  // replaces 1a69c4c9/504219
+    file[]: crc = 27795609; size =    893324; name = Dat\ST06_00.BIN  // replaces 93d1e87d/894910
+    file[]: crc = 675e3fc2; size =    953986; name = Dat\ST06_00B.BIN  // replaces 03769a87/955572
+    file[]: crc = 6584b857; size =    914456; name = Dat\ST06_00C.BIN  // replaces 1130c66c/916042
+    file[]: crc = 3930766c; size =    958424; name = Dat\ST06_00D.BIN  // replaces 0c8693ed/960010
+    file[]: crc = 53fa6323; size =    327528; name = Dat\ST06_01.BIN  // replaces e4a2b63b/329234
+    file[]: crc = dd9dc38f; size =    114068; name = Dat\ST06_01B.BIN  // replaces 5ec5fb66/115774
+    file[]: crc = c5676a6b; size =   1080994; name = Dat\ST06_02.BIN  // replaces 6a5ada0a/1081154
+    file[]: crc = 1655a3cd; size =    597399; name = Dat\ST06_02D.BIN  // replaces 78dc63ba/597559
+    file[]: crc = 7e4c3185; size =    327724; name = Dat\ST06_04.BIN  // replaces 5d24a13b/329431
+    file[]: crc = 8a76f6f9; size =    866384; name = Dat\ST08_00.BIN  // replaces 5b6a7b8e/866742
+    file[]: crc = 8baa5544; size =    852844; name = Dat\ST08_00B.BIN  // replaces 2c369ccc/853202
+    file[]: crc = 0a5a08a5; size =    830180; name = Dat\ST08_00C.BIN  // replaces 9868f05b/830538
+    file[]: crc = eb389f5b; size =    653999; name = Dat\ST08_01.BIN  // replaces ed00a7fc/654554
+    file[]: crc = 31538916; size =    649155; name = Dat\ST08_02.BIN  // replaces 0d9d8eb0/649367
+    file[]: crc = 48a1ad07; size =    229385; name = Dat\ST08_03.BIN  // replaces 84b091af/229518
+    file[]: crc = 35f4119e; size =    230657; name = Dat\ST08_04.BIN  // replaces 2acc844f/230790
+    file[]: crc = eb02fef2; size =    370350; name = Dat\ST09_00.BIN  // replaces 49e1e50f/370352
+    file[]: crc = 888c1eac; size =    439506; name = Dat\ST09_03.BIN  // replaces 9225017c/439508
+    file[]: crc = 6d691d53; size =    431522; name = Dat\ST09_05.BIN  // replaces a318b2aa/431524
+    file[]: crc = dc748ea0; size =    942944; name = Dat\ST0A_00.BIN  // replaces 6241230a/943682
+    file[]: crc = 0591778a; size =    989193; name = Dat\ST0A_00C.BIN  // replaces 9e0e6aa5/989931
+    file[]: crc = 06d873cd; size =    976273; name = Dat\ST0A_00D.BIN  // replaces 1dc7b8d2/977011
+    file[]: crc = 2f122b18; size =    649646; name = Dat\ST0B_00.BIN  // replaces 48561bd6/649849
+    file[]: crc = 950f2c63; size =    459454; name = Dat\ST0B_00B.BIN  // replaces 6c08ced0/459657
+    file[]: crc = 5b7cb839; size =    560194; name = Dat\ST0B_00C.BIN  // replaces 3b8fa930/560397
+    file[]: crc = a4213cb0; size =    884949; name = Dat\ST0C.BIN  // replaces 4faef269/885161
+    file[]: crc = 0ff0f710; size =   1149946; name = Dat\ST0CB.BIN  // replaces c52cef50/1150158
+    file[]: crc = 6717da37; size =    860322; name = Dat\ST0CC.BIN  // replaces f58a5bf3/860534
+    file[]: crc = 9cfce325; size =    430774; name = Dat\ST0D_00.BIN  // replaces dc27e8ab/431020
+    file[]: crc = 6c4b5ecf; size =    447158; name = Dat\ST0D_00C.BIN  // replaces 5fa551a6/447404
+    file[]: crc = 42e0996d; size =    439054; name = Dat\ST0D_00D.BIN  // replaces 93bd0feb/439300
+    file[]: crc = 4ef1be6b; size =    319182; name = Dat\ST0D_01.BIN  // replaces 374f9d73/319398
+    file[]: crc = acd574b2; size =   1347480; name = Dat\ST0E.BIN  // replaces 00d3f1dd/1347654
+    file[]: crc = 302b2158; size =    606867; name = Dat\ST0F_00.BIN  // replaces bf0255e9/608268
+    file[]: crc = bb23c647; size =    427030; name = Dat\ST0F_02.BIN  // replaces 77b2eaad/427580
+    file[]: crc = e90d0031; size =    443714; name = Dat\ST0F_02B.BIN  // replaces 2b7cf10e/444264
+    file[]: crc = f33c29d7; size =    443714; name = Dat\ST0F_02C.BIN  // replaces 78858e39/444264
+    file[]: crc = f4f28e97; size =    427318; name = Dat\ST0F_02D.BIN  // replaces ab0e5241/427868
+    file[]: crc = edac2bff; size =    516465; name = Dat\ST0F_03.BIN  // replaces 7b51fd54/516953
+    file[]: crc = f3769864; size =    414191; name = Dat\ST10_00.BIN  // replaces 18c060c3/414625
+    file[]: crc = b7745879; size =    344195; name = Dat\ST10_00B.BIN  // replaces 5de29480/344629
+    file[]: crc = 5a6e2852; size =    407479; name = Dat\ST10_00C.BIN  // replaces ab49968a/407913
+    file[]: crc = 9d2df822; size =    117426; name = Dat\ST10_01.BIN  // replaces b128b20d/118427
+    file[]: crc = 735ec11f; size =    117490; name = Dat\ST10_02.BIN  // replaces 0a9ba8e4/118491
+    file[]: crc = 57a16608; size =    150494; name = Dat\ST10_03.BIN  // replaces 16a63344/151495
+    file[]: crc = 7861ddab; size =    197707; name = Dat\ST10_04.BIN  // replaces 18fa5d3b/197951
+    file[]: crc = 547fecf5; size =     90044; name = Dat\ST10_05.BIN  // replaces 14f63c53/91055
+    file[]: crc = d21df102; size =    348895; name = Dat\ST11_00.BIN  // replaces fa52c62c/349515
+    file[]: crc = 73925f6e; size =    291983; name = Dat\ST11_00B.BIN  // replaces 49b7df75/292603
+    file[]: crc = 7f657173; size =    331795; name = Dat\ST11_00C.BIN  // replaces 9c97626a/332415
+    file[]: crc = 9df92a42; size =    485124; name = Dat\ST12_00.BIN  // replaces 1c1c188e/485239
+    file[]: crc = b26935cd; size =   1090240; name = Dat\ST13_00.BIN  // replaces ccfefbf6/1090705
+    file[]: crc = 5651166a; size =    972000; name = Dat\ST13_00B.BIN  // replaces 9c7a0cef/972465
+    file[]: crc = 9ac534aa; size =   1306653; name = Dat\ST14.BIN  // replaces 76a025a9/1306837
+    file[]: crc = 8713f906; size =    237630; name = Dat\ST14_00.BIN  // replaces 6b736c55/237814
+    file[]: crc = f8d42a2c; size =    216334; name = Dat\ST14_00B.BIN  // replaces c029968c/216518
+    file[]: crc = 07e78ef3; size =   1430049; name = Dat\ST17.BIN  // replaces b41c0fac/1430279
+    file[]: crc = e123c7dd; size =    427382; name = Dat\ST19.BIN  // replaces 6a222120/428142
+    file[]: crc = 4e3a936a; size =    509534; name = Dat\ST19_03.BIN  // replaces 503e87b2/510294
+    file[]: crc = 80910e1d; size =    791711; name = Dat\ST1A_00.BIN  // replaces af716c03/792192
+    file[]: crc = a78744bc; size =    526014; name = Dat\ST1A_01.BIN  // replaces 70727b38/526495
+    file[]: crc = 5884dbc6; size =    233397; name = Dat\ST1A_01B.BIN  // replaces 3bc9244e/233878
+    file[]: crc = 52e9d7ec; size =    288033; name = Dat\ST1A_01C.BIN  // replaces 52576613/288514
+    file[]: crc = c23f2f3c; size =    780314; name = Dat\ST1A_02.BIN  // replaces bed861d6/780795
+    file[]: crc = b9ce7594; size =    775287; name = Dat\ST1A_02B.BIN  // replaces 4152914d/775768
+    file[]: crc = c9932e54; size =    369657; name = Dat\ST1A_02C.BIN  // replaces ae2b2844/370138
+    file[]: crc = e94b3d03; size =    171693; name = Dat\ST1A_02D.BIN  // replaces fc1dfae9/172174
+    file[]: crc = 7d61ad01; size =   1066747; name = Dat\ST1B_00.BIN  // replaces 64b868b4/1067426
+    file[]: crc = d2caf29f; size =   1137867; name = Dat\ST1B_00B.BIN  // replaces 7ae76666/1138546
+    file[]: crc = 352325ad; size =    501977; name = Dat\ST1C.BIN  // replaces 252322a2/503763
+    file[]: crc = 17d23c10; size =    215446; name = Dat\ST1D.BIN  // replaces 788a388d/215499
+    file[]: crc = d61d0970; size =     47262; name = Dat\SUB_KEY.BIN  // replaces 295c62ff/47619
+    file[]: crc = c10772a7; size =     47262; name = Dat\SUB_WPN.BIN  // replaces 85f411f5/47619
+    file[]: crc = 8de9c4be; size =    585956; name = Dat\SUPPORT.BIN  // replaces 0b2a4794/588698
+    file[]: crc = 5ea3b793; size =    585956; name = Dat\SUPPORT2.BIN  // replaces e164b665/588698
+
+    file[]: crc = 6b7cee9e; size =   1491968; name = rockman.exe  // new file
+
+    file[]: remove = MEGAMAN.EXE
+	
+	EXENAME = rockman
+
+end
+
+//
+// Rockman Dash CD Chinese
+//
+game[pc-cd-ch]:
+	name = Chinese CD
+	anchorfile = rockman.exe
+	imports = pc-cd-en
+    file[]: crc = f6a7775e; size =       334; name = layout.bin  // replaces c260a1b1/334
+    file[]: crc = a2654161; size =   1130600; name = Dat\DEMO_DAT.BIN  // replaces 46445e5c/1064508
+    file[]: crc = 6b201781; size =    889284; name = Dat\INIT_DAT.BIN  // replaces f2e83b69/208380
+    file[]: crc = f684c301; size =     66096; name = Dat\MAP_A1.BIN  // replaces 1c01d452/66096
+    file[]: crc = 6c6a590c; size =     66096; name = Dat\MAP_A2.BIN  // replaces b76f7497/66096
+    file[]: crc = f684c301; size =     66096; name = Dat\MAP_B1.BIN  // replaces f3cca7c5/66096
+    file[]: crc = 6c6a590c; size =     66096; name = Dat\MAP_B2.BIN  // replaces 58a20700/66096
+    file[]: crc = fa73024b; size =     66096; name = Dat\MAP_B3.BIN  // replaces 1cfd58f2/66096
+    file[]: crc = 58a54a93; size =    209458; name = Dat\ST00_01.BIN  // replaces 5727df31/209865
+    file[]: crc = e69cd607; size =    202748; name = Dat\ST00_02.BIN  // replaces e54c9a61/203361
+    file[]: crc = 2b63781a; size =    487102; name = Dat\ST01.BIN  // replaces b3d3f1e3/290038
+    file[]: crc = aa5b70ee; size =    653831; name = Dat\ST03_00.BIN  // replaces 89750f12/657675
+    file[]: crc = 22d3dd2c; size =    520810; name = Dat\ST03_00B.BIN  // replaces 63ef4304/523949
+    file[]: crc = 6703efa8; size =    559362; name = Dat\ST03_00C.BIN  // replaces a4d1cbef/562501
+    file[]: crc = 532c9ead; size =    523663; name = Dat\ST03_00D.BIN  // replaces 78676bef/527507
+    file[]: crc = ec5e1fc2; size =     74942; name = Dat\ST03_03.BIN  // replaces bc188ba0/78081
+    file[]: crc = 560f3eea; size =    201843; name = Dat\ST03_05.BIN  // replaces c9444602/202243
+    file[]: crc = dcd30927; size =    434633; name = Dat\ST03_06.BIN  // replaces 4b24aeb7/436439
+    file[]: crc = b1841d8a; size =    499254; name = Dat\ST03_07.BIN  // replaces 5514a5c9/500859
+    file[]: crc = 7b639467; size =    250997; name = Dat\ST03_08.BIN  // replaces 326b8886/251116
+    file[]: crc = e48d77cf; size =    697301; name = Dat\ST04_00.BIN  // replaces d238fbb5/701287
+    file[]: crc = 4b94e143; size =    560221; name = Dat\ST04_00B.BIN  // replaces dcb342f1/564207
+    file[]: crc = 50642098; size =    615860; name = Dat\ST04_00C.BIN  // replaces 8139bfe3/619377
+    file[]: crc = caaa9150; size =    616648; name = Dat\ST04_00D.BIN  // replaces bd1fe148/620165
+    file[]: crc = 919364c7; size =    627172; name = Dat\ST04_00E.BIN  // replaces 76071113/630689
+    file[]: crc = f396d01e; size =    691652; name = Dat\ST04_00F.BIN  // replaces 4f3ea275/695169
+    file[]: crc = a447842a; size =    302427; name = Dat\ST04_01.BIN  // replaces 03fc78a8/304895
+    file[]: crc = e4cad983; size =    280807; name = Dat\ST04_02.BIN  // replaces 0bef84f1/281868
+    file[]: crc = a5f7bbe6; size =    201091; name = Dat\ST04_03.BIN  // replaces 33be5918/202214
+    file[]: crc = c95c7965; size =    273581; name = Dat\ST04_04.BIN  // replaces 4b404561/274241
+    file[]: crc = 43c129bd; size =    357225; name = Dat\ST04_05.BIN  // replaces 83281c46/357889
+    file[]: crc = 6fad2313; size =    650424; name = Dat\ST05_00.BIN  // replaces d2c24dc9/653754
+    file[]: crc = 81a0f4d2; size =    589692; name = Dat\ST05_00B.BIN  // replaces 45834e18/593022
+    file[]: crc = f1476a70; size =    284776; name = Dat\ST05_00C.BIN  // replaces edc79e60/288183
+    file[]: crc = f0b1ca11; size =    629724; name = Dat\ST05_00D.BIN  // replaces 512e98fb/633054
+    file[]: crc = fdf0636f; size =    659151; name = Dat\ST05_00E.BIN  // replaces e5d6fd01/664631
+    file[]: crc = 7dc132ee; size =    667643; name = Dat\ST05_00F.BIN  // replaces ca6a4c99/673123
+    file[]: crc = 5c500bf1; size =    679295; name = Dat\ST05_00G.BIN  // replaces 3e21a60a/684775
+    file[]: crc = 4fc6e87c; size =    691007; name = Dat\ST05_00H.BIN  // replaces 8f018cf1/696487
+    file[]: crc = 313bf2c9; size =    673607; name = Dat\ST05_00I.BIN  // replaces f3afebc7/679087
+    file[]: crc = 71d9131e; size =    635653; name = Dat\ST05_00J.BIN  // replaces e83b8bbc/639512
+    file[]: crc = dced5f2e; size =    885205; name = Dat\ST05_01.BIN  // replaces 7e2dc436/886646
+    file[]: crc = 28a0b68f; size =    425982; name = Dat\ST05_02.BIN  // replaces 2f045cd1/429548
+    file[]: crc = fe80a858; size =    503658; name = Dat\ST05_04.BIN  // replaces 1a69c4c9/504219
+    file[]: crc = 4e77ca62; size =    890106; name = Dat\ST06_00.BIN  // replaces 93d1e87d/894910
+    file[]: crc = e25cc825; size =    950768; name = Dat\ST06_00B.BIN  // replaces 03769a87/955572
+    file[]: crc = f917036f; size =    911238; name = Dat\ST06_00C.BIN  // replaces 1130c66c/916042
+    file[]: crc = a1f0388b; size =    955206; name = Dat\ST06_00D.BIN  // replaces 0c8693ed/960010
+    file[]: crc = dddfa527; size =    325527; name = Dat\ST06_01.BIN  // replaces e4a2b63b/329234
+    file[]: crc = 1cbe815e; size =    112067; name = Dat\ST06_01B.BIN  // replaces 5ec5fb66/115774
+    file[]: crc = a0eec5d2; size =   1080643; name = Dat\ST06_02.BIN  // replaces 6a5ada0a/1081154
+    file[]: crc = 4121dfbd; size =    597048; name = Dat\ST06_02D.BIN  // replaces 78dc63ba/597559
+    file[]: crc = 832ead3d; size =    325486; name = Dat\ST06_04.BIN  // replaces 5d24a13b/329431
+    file[]: crc = 6c1c1387; size =    864804; name = Dat\ST08_00.BIN  // replaces 5b6a7b8e/866742
+    file[]: crc = c66fb14d; size =    851264; name = Dat\ST08_00B.BIN  // replaces 2c369ccc/853202
+    file[]: crc = 343aed6e; size =    828600; name = Dat\ST08_00C.BIN  // replaces 9868f05b/830538
+    file[]: crc = 97c8219d; size =    653245; name = Dat\ST08_01.BIN  // replaces ed00a7fc/654554
+    file[]: crc = 2a0d476e; size =    649009; name = Dat\ST08_02.BIN  // replaces 0d9d8eb0/649367
+    file[]: crc = 16f91411; size =    228562; name = Dat\ST08_03.BIN  // replaces 84b091af/229518
+    file[]: crc = 80cacaa1; size =    229834; name = Dat\ST08_04.BIN  // replaces 2acc844f/230790
+    file[]: crc = 1c735028; size =    369687; name = Dat\ST09_00.BIN  // replaces 49e1e50f/370352
+    file[]: crc = e1008559; size =    438843; name = Dat\ST09_03.BIN  // replaces 9225017c/439508
+    file[]: crc = 38d7ee34; size =    430859; name = Dat\ST09_05.BIN  // replaces a318b2aa/431524
+    file[]: crc = 4e286e3f; size =    942336; name = Dat\ST0A_00.BIN  // replaces 6241230a/943682
+    file[]: crc = 857713f4; size =    988585; name = Dat\ST0A_00C.BIN  // replaces 9e0e6aa5/989931
+    file[]: crc = fc899c0d; size =    975665; name = Dat\ST0A_00D.BIN  // replaces 1dc7b8d2/977011
+    file[]: crc = 628f794b; size =    648709; name = Dat\ST0B_00.BIN  // replaces 48561bd6/649849
+    file[]: crc = 3e50d92b; size =    458517; name = Dat\ST0B_00B.BIN  // replaces 6c08ced0/459657
+    file[]: crc = 837b2002; size =    559257; name = Dat\ST0B_00C.BIN  // replaces 3b8fa930/560397
+    file[]: crc = 31bc2919; size =    884312; name = Dat\ST0C.BIN  // replaces 4faef269/885161
+    file[]: crc = 6491f63b; size =   1149309; name = Dat\ST0CB.BIN  // replaces c52cef50/1150158
+    file[]: crc = 3d962eac; size =    859685; name = Dat\ST0CC.BIN  // replaces f58a5bf3/860534
+    file[]: crc = 36785582; size =    428966; name = Dat\ST0D_00.BIN  // replaces dc27e8ab/431020
+    file[]: crc = 1d02f505; size =    445350; name = Dat\ST0D_00C.BIN  // replaces 5fa551a6/447404
+    file[]: crc = 4a107345; size =    437246; name = Dat\ST0D_00D.BIN  // replaces 93bd0feb/439300
+    file[]: crc = 185fe666; size =    318529; name = Dat\ST0D_01.BIN  // replaces 374f9d73/319398
+    file[]: crc = cf804b37; size =   1346934; name = Dat\ST0E.BIN  // replaces 00d3f1dd/1347654
+    file[]: crc = 9893695f; size =    604875; name = Dat\ST0F_00.BIN  // replaces bf0255e9/608268
+    file[]: crc = da51324c; size =    426276; name = Dat\ST0F_02.BIN  // replaces 77b2eaad/427580
+    file[]: crc = 7fc48a6e; size =    442960; name = Dat\ST0F_02B.BIN  // replaces 2b7cf10e/444264
+    file[]: crc = 52e0bf50; size =    442960; name = Dat\ST0F_02C.BIN  // replaces 78858e39/444264
+    file[]: crc = 567bea73; size =    426564; name = Dat\ST0F_02D.BIN  // replaces ab0e5241/427868
+    file[]: crc = ad1d5df8; size =    515734; name = Dat\ST0F_03.BIN  // replaces 7b51fd54/516953
+    file[]: crc = 9aa54192; size =    413966; name = Dat\ST10_00.BIN  // replaces 18c060c3/414625
+    file[]: crc = ccf06293; size =    343970; name = Dat\ST10_00B.BIN  // replaces 5de29480/344629
+    file[]: crc = bd0d1a09; size =    407254; name = Dat\ST10_00C.BIN  // replaces ab49968a/407913
+    file[]: crc = 8128bf51; size =    117150; name = Dat\ST10_01.BIN  // replaces b128b20d/118427
+    file[]: crc = e8df6d6e; size =    117214; name = Dat\ST10_02.BIN  // replaces 0a9ba8e4/118491
+    file[]: crc = dd949ef9; size =    150218; name = Dat\ST10_03.BIN  // replaces 16a63344/151495
+    file[]: crc = bb46d121; size =    197528; name = Dat\ST10_04.BIN  // replaces 18fa5d3b/197951
+    file[]: crc = a0d7bb85; size =     88587; name = Dat\ST10_05.BIN  // replaces 14f63c53/91055
+    file[]: crc = 3b5865c5; size =    348497; name = Dat\ST11_00.BIN  // replaces fa52c62c/349515
+    file[]: crc = 0a9d253c; size =    291585; name = Dat\ST11_00B.BIN  // replaces 49b7df75/292603
+    file[]: crc = fdbb3209; size =    331397; name = Dat\ST11_00C.BIN  // replaces 9c97626a/332415
+    file[]: crc = 6e1c9a67; size =    484452; name = Dat\ST12_00.BIN  // replaces 1c1c188e/485239
+    file[]: crc = 4bbd969e; size =   1089658; name = Dat\ST13_00.BIN  // replaces ccfefbf6/1090705
+    file[]: crc = ac8030e2; size =    971418; name = Dat\ST13_00B.BIN  // replaces 9c7a0cef/972465
+    file[]: crc = 174688e3; size =   1306123; name = Dat\ST14.BIN  // replaces 76a025a9/1306837
+    file[]: crc = c15a5aa6; size =    237100; name = Dat\ST14_00.BIN  // replaces 6b736c55/237814
+    file[]: crc = d90ccdc1; size =    215804; name = Dat\ST14_00B.BIN  // replaces c029968c/216518
+    file[]: crc = 4114f304; size =   1429859; name = Dat\ST17.BIN  // replaces b41c0fac/1430279
+    file[]: crc = aa2cd65b; size =    426236; name = Dat\ST19.BIN  // replaces 6a222120/428142
+    file[]: crc = 8c209e20; size =    508388; name = Dat\ST19_03.BIN  // replaces 503e87b2/510294
+    file[]: crc = 6822f8e7; size =    791042; name = Dat\ST1A_00.BIN  // replaces af716c03/792192
+    file[]: crc = f4965858; size =    525345; name = Dat\ST1A_01.BIN  // replaces 70727b38/526495
+    file[]: crc = 351f7e72; size =    232728; name = Dat\ST1A_01B.BIN  // replaces 3bc9244e/233878
+    file[]: crc = da0ecf2a; size =    287364; name = Dat\ST1A_01C.BIN  // replaces 52576613/288514
+    file[]: crc = 25d93710; size =    779645; name = Dat\ST1A_02.BIN  // replaces bed861d6/780795
+    file[]: crc = 4eadcd12; size =    774618; name = Dat\ST1A_02B.BIN  // replaces 4152914d/775768
+    file[]: crc = 52aed8cc; size =    368988; name = Dat\ST1A_02C.BIN  // replaces ae2b2844/370138
+    file[]: crc = 9de0305e; size =    171024; name = Dat\ST1A_02D.BIN  // replaces fc1dfae9/172174
+    file[]: crc = 714a1dc1; size =   1064287; name = Dat\ST1B_00.BIN  // replaces 64b868b4/1067426
+    file[]: crc = 8e75bf5c; size =   1135407; name = Dat\ST1B_00B.BIN  // replaces 7ae76666/1138546
+    file[]: crc = 047616d4; size =    500976; name = Dat\ST1C.BIN  // replaces 252322a2/503763
+    file[]: crc = a97b7c28; size =    215325; name = Dat\ST1D.BIN  // replaces 788a388d/215499
+    file[]: crc = 1995258d; size =     45606; name = Dat\SUB_KEY.BIN  // replaces 295c62ff/47619
+    file[]: crc = 19ba47c3; size =     45606; name = Dat\SUB_WPN.BIN  // replaces 85f411f5/47619
+    file[]: crc = e8af0cba; size =    582202; name = Dat\SUPPORT.BIN  // replaces 0b2a4794/588698
+    file[]: crc = be6e0284; size =    582202; name = Dat\SUPPORT2.BIN  // replaces e164b665/588698
+
+    file[]: crc = e7cc42a9; size =   1489920; name = rockman.exe  // new file
+
+    file[]: remove = MEGAMAN.EXE
+	
+	EXENAME = rockman
+
+end
+
+//
+// Rockman Dash CD Taiwanese
+//
+game[pc-cd-tw]:
+	name = Taiwanese CD
+	anchorfile = rockman.exe
+	imports = pc-cd-en
+    file[]: crc = 2df17146; size =       334; name = layout.bin  // replaces c260a1b1/334
+    file[]: crc = 7f55ce35; size =   1130600; name = Dat\DEMO_DAT.BIN  // replaces 46445e5c/1064508
+    file[]: crc = 77ac3451; size =    900260; name = Dat\INIT_DAT.BIN  // replaces f2e83b69/208380
+    file[]: crc = f684c301; size =     66096; name = Dat\MAP_A1.BIN  // replaces 1c01d452/66096
+    file[]: crc = 6c6a590c; size =     66096; name = Dat\MAP_A2.BIN  // replaces b76f7497/66096
+    file[]: crc = f684c301; size =     66096; name = Dat\MAP_B1.BIN  // replaces f3cca7c5/66096
+    file[]: crc = 6c6a590c; size =     66096; name = Dat\MAP_B2.BIN  // replaces 58a20700/66096
+    file[]: crc = fa73024b; size =     66096; name = Dat\MAP_B3.BIN  // replaces 1cfd58f2/66096
+    file[]: crc = 8e522bff; size =    209458; name = Dat\ST00_01.BIN  // replaces 5727df31/209865
+    file[]: crc = be2d3218; size =    202748; name = Dat\ST00_02.BIN  // replaces e54c9a61/203361
+    file[]: crc = 64a3f4a3; size =    487102; name = Dat\ST01.BIN  // replaces b3d3f1e3/290038
+    file[]: crc = 025929a0; size =    653833; name = Dat\ST03_00.BIN  // replaces 89750f12/657675
+    file[]: crc = e6877538; size =    520826; name = Dat\ST03_00B.BIN  // replaces 63ef4304/523949
+    file[]: crc = 3b5159ed; size =    559378; name = Dat\ST03_00C.BIN  // replaces a4d1cbef/562501
+    file[]: crc = 6fe5351c; size =    523665; name = Dat\ST03_00D.BIN  // replaces 78676bef/527507
+    file[]: crc = 87e9cf48; size =     74958; name = Dat\ST03_03.BIN  // replaces bc188ba0/78081
+    file[]: crc = 6ff1f596; size =    201843; name = Dat\ST03_05.BIN  // replaces c9444602/202243
+    file[]: crc = 1ed0e36f; size =    434630; name = Dat\ST03_06.BIN  // replaces 4b24aeb7/436439
+    file[]: crc = 4d007964; size =    499254; name = Dat\ST03_07.BIN  // replaces 5514a5c9/500859
+    file[]: crc = ef487783; size =    250997; name = Dat\ST03_08.BIN  // replaces 326b8886/251116
+    file[]: crc = ceac06cb; size =    697305; name = Dat\ST04_00.BIN  // replaces d238fbb5/701287
+    file[]: crc = 617b1edb; size =    560225; name = Dat\ST04_00B.BIN  // replaces dcb342f1/564207
+    file[]: crc = 130c6f2e; size =    615860; name = Dat\ST04_00C.BIN  // replaces 8139bfe3/619377
+    file[]: crc = 89c2dee6; size =    616648; name = Dat\ST04_00D.BIN  // replaces bd1fe148/620165
+    file[]: crc = d2fb2b71; size =    627172; name = Dat\ST04_00E.BIN  // replaces 76071113/630689
+    file[]: crc = b0fe9fa8; size =    691652; name = Dat\ST04_00F.BIN  // replaces 4f3ea275/695169
+    file[]: crc = 8539a7af; size =    302427; name = Dat\ST04_01.BIN  // replaces 03fc78a8/304895
+    file[]: crc = 4542d417; size =    280809; name = Dat\ST04_02.BIN  // replaces 0bef84f1/281868
+    file[]: crc = df6ed170; size =    201091; name = Dat\ST04_03.BIN  // replaces 33be5918/202214
+    file[]: crc = 8bfc3ec7; size =    273581; name = Dat\ST04_04.BIN  // replaces 4b404561/274241
+    file[]: crc = 84af66e7; size =    357225; name = Dat\ST04_05.BIN  // replaces 83281c46/357889
+    file[]: crc = 75626389; size =    650424; name = Dat\ST05_00.BIN  // replaces d2c24dc9/653754
+    file[]: crc = 9b6fb448; size =    589692; name = Dat\ST05_00B.BIN  // replaces 45834e18/593022
+    file[]: crc = 05c171c2; size =    284806; name = Dat\ST05_00C.BIN  // replaces edc79e60/288183
+    file[]: crc = ea7e8a8b; size =    629724; name = Dat\ST05_00D.BIN  // replaces 512e98fb/633054
+    file[]: crc = d00a013b; size =    659151; name = Dat\ST05_00E.BIN  // replaces e5d6fd01/664631
+    file[]: crc = 503b50ba; size =    667643; name = Dat\ST05_00F.BIN  // replaces ca6a4c99/673123
+    file[]: crc = 71aa69a5; size =    679295; name = Dat\ST05_00G.BIN  // replaces 3e21a60a/684775
+    file[]: crc = 623c8a28; size =    691007; name = Dat\ST05_00H.BIN  // replaces 8f018cf1/696487
+    file[]: crc = 1cc1909d; size =    673607; name = Dat\ST05_00I.BIN  // replaces f3afebc7/679087
+    file[]: crc = 7b6739a5; size =    635658; name = Dat\ST05_00J.BIN  // replaces e83b8bbc/639512
+    file[]: crc = fb7f5903; size =    885188; name = Dat\ST05_01.BIN  // replaces 7e2dc436/886646
+    file[]: crc = 312d7c67; size =    425982; name = Dat\ST05_02.BIN  // replaces 2f045cd1/429548
+    file[]: crc = b7689bb5; size =    503658; name = Dat\ST05_04.BIN  // replaces 1a69c4c9/504219
+    file[]: crc = 7329d2ae; size =    890110; name = Dat\ST06_00.BIN  // replaces 93d1e87d/894910
+    file[]: crc = 2a709497; size =    950772; name = Dat\ST06_00B.BIN  // replaces 03769a87/955572
+    file[]: crc = c1a93b2f; size =    911242; name = Dat\ST06_00C.BIN  // replaces 1130c66c/916042
+    file[]: crc = 787616c1; size =    955210; name = Dat\ST06_00D.BIN  // replaces 0c8693ed/960010
+    file[]: crc = c9032b64; size =    325531; name = Dat\ST06_01.BIN  // replaces e4a2b63b/329234
+    file[]: crc = 043144ae; size =    112071; name = Dat\ST06_01B.BIN  // replaces 5ec5fb66/115774
+    file[]: crc = 34a443cb; size =   1080643; name = Dat\ST06_02.BIN  // replaces 6a5ada0a/1081154
+    file[]: crc = 395260f0; size =    597048; name = Dat\ST06_02D.BIN  // replaces 78dc63ba/597559
+    file[]: crc = 7b8465b1; size =    325480; name = Dat\ST06_04.BIN  // replaces 5d24a13b/329431
+    file[]: crc = 756fe5db; size =    864806; name = Dat\ST08_00.BIN  // replaces 5b6a7b8e/866742
+    file[]: crc = 81a47114; size =    851266; name = Dat\ST08_00B.BIN  // replaces 2c369ccc/853202
+    file[]: crc = 5fa930a8; size =    828602; name = Dat\ST08_00C.BIN  // replaces 9868f05b/830538
+    file[]: crc = ff5c8bdd; size =    653245; name = Dat\ST08_01.BIN  // replaces ed00a7fc/654554
+    file[]: crc = 15406548; size =    649006; name = Dat\ST08_02.BIN  // replaces 0d9d8eb0/649367
+    file[]: crc = 504250e7; size =    228560; name = Dat\ST08_03.BIN  // replaces 84b091af/229518
+    file[]: crc = 6c3818ee; size =    229832; name = Dat\ST08_04.BIN  // replaces 2acc844f/230790
+    file[]: crc = 52cf1367; size =    369689; name = Dat\ST09_00.BIN  // replaces 49e1e50f/370352
+    file[]: crc = cdea1672; size =    438845; name = Dat\ST09_03.BIN  // replaces 9225017c/439508
+    file[]: crc = db9c91fa; size =    430861; name = Dat\ST09_05.BIN  // replaces a318b2aa/431524
+    file[]: crc = 316ac688; size =    942335; name = Dat\ST0A_00.BIN  // replaces 6241230a/943682
+    file[]: crc = d39c6ea5; size =    988584; name = Dat\ST0A_00C.BIN  // replaces 9e0e6aa5/989931
+    file[]: crc = e7908a67; size =    975664; name = Dat\ST0A_00D.BIN  // replaces 1dc7b8d2/977011
+    file[]: crc = 100752fc; size =    648704; name = Dat\ST0B_00.BIN  // replaces 48561bd6/649849
+    file[]: crc = 1ae15868; size =    458512; name = Dat\ST0B_00B.BIN  // replaces 6c08ced0/459657
+    file[]: crc = 48085740; size =    559252; name = Dat\ST0B_00C.BIN  // replaces 3b8fa930/560397
+    file[]: crc = 8b2b859b; size =    884306; name = Dat\ST0C.BIN  // replaces 4faef269/885161
+    file[]: crc = a6c8fcec; size =   1149303; name = Dat\ST0CB.BIN  // replaces c52cef50/1150158
+    file[]: crc = 188a4c3d; size =    859679; name = Dat\ST0CC.BIN  // replaces f58a5bf3/860534
+    file[]: crc = 56fb2d75; size =    428970; name = Dat\ST0D_00.BIN  // replaces dc27e8ab/431020
+    file[]: crc = ae9142e8; size =    445354; name = Dat\ST0D_00C.BIN  // replaces 5fa551a6/447404
+    file[]: crc = b4758b8a; size =    437250; name = Dat\ST0D_00D.BIN  // replaces 93bd0feb/439300
+    file[]: crc = 39bce86c; size =    318529; name = Dat\ST0D_01.BIN  // replaces 374f9d73/319398
+    file[]: crc = 01f40773; size =   1346934; name = Dat\ST0E.BIN  // replaces 00d3f1dd/1347654
+    file[]: crc = 07ee9143; size =    604875; name = Dat\ST0F_00.BIN  // replaces bf0255e9/608268
+    file[]: crc = 0e65632d; size =    426276; name = Dat\ST0F_02.BIN  // replaces 77b2eaad/427580
+    file[]: crc = abf0db0f; size =    442960; name = Dat\ST0F_02B.BIN  // replaces 2b7cf10e/444264
+    file[]: crc = 86d4ee31; size =    442960; name = Dat\ST0F_02C.BIN  // replaces 78858e39/444264
+    file[]: crc = 824fbb12; size =    426564; name = Dat\ST0F_02D.BIN  // replaces ab0e5241/427868
+    file[]: crc = 3ae50d81; size =    515734; name = Dat\ST0F_03.BIN  // replaces 7b51fd54/516953
+    file[]: crc = 0e42627b; size =    413960; name = Dat\ST10_00.BIN  // replaces 18c060c3/414625
+    file[]: crc = e2aede0e; size =    343964; name = Dat\ST10_00B.BIN  // replaces 5de29480/344629
+    file[]: crc = d20715fe; size =    407248; name = Dat\ST10_00C.BIN  // replaces ab49968a/407913
+    file[]: crc = 2227e153; size =    117150; name = Dat\ST10_01.BIN  // replaces b128b20d/118427
+    file[]: crc = 4bd0336c; size =    117214; name = Dat\ST10_02.BIN  // replaces 0a9ba8e4/118491
+    file[]: crc = 7e9bc0fb; size =    150218; name = Dat\ST10_03.BIN  // replaces 16a63344/151495
+    file[]: crc = ece8557e; size =    197532; name = Dat\ST10_04.BIN  // replaces 18fa5d3b/197951
+    file[]: crc = 81a99800; size =     88587; name = Dat\ST10_05.BIN  // replaces 14f63c53/91055
+    file[]: crc = 2623b7eb; size =    348494; name = Dat\ST11_00.BIN  // replaces fa52c62c/349515
+    file[]: crc = 471df1f0; size =    291582; name = Dat\ST11_00B.BIN  // replaces 49b7df75/292603
+    file[]: crc = ee6d0fed; size =    331394; name = Dat\ST11_00C.BIN  // replaces 9c97626a/332415
+    file[]: crc = 53bd9cee; size =    484456; name = Dat\ST12_00.BIN  // replaces 1c1c188e/485239
+    file[]: crc = 94972798; size =   1089658; name = Dat\ST13_00.BIN  // replaces ccfefbf6/1090705
+    file[]: crc = 73aa81e4; size =    971418; name = Dat\ST13_00B.BIN  // replaces 9c7a0cef/972465
+    file[]: crc = 8cc0e718; size =   1306123; name = Dat\ST14.BIN  // replaces 76a025a9/1306837
+    file[]: crc = 5adc355d; size =    237100; name = Dat\ST14_00.BIN  // replaces 6b736c55/237814
+    file[]: crc = 428aa23a; size =    215804; name = Dat\ST14_00B.BIN  // replaces c029968c/216518
+    file[]: crc = 518d5666; size =   1429859; name = Dat\ST17.BIN  // replaces b41c0fac/1430279
+    file[]: crc = 99b9d011; size =    426238; name = Dat\ST19.BIN  // replaces 6a222120/428142
+    file[]: crc = 51184059; size =    508390; name = Dat\ST19_03.BIN  // replaces 503e87b2/510294
+    file[]: crc = c089a998; size =    791042; name = Dat\ST1A_00.BIN  // replaces af716c03/792192
+    file[]: crc = 5c3d0927; size =    525345; name = Dat\ST1A_01.BIN  // replaces 70727b38/526495
+    file[]: crc = 9db42f0d; size =    232728; name = Dat\ST1A_01B.BIN  // replaces 3bc9244e/233878
+    file[]: crc = 72a59e55; size =    287364; name = Dat\ST1A_01C.BIN  // replaces 52576613/288514
+    file[]: crc = 8d72666f; size =    779645; name = Dat\ST1A_02.BIN  // replaces bed861d6/780795
+    file[]: crc = e6069c6d; size =    774618; name = Dat\ST1A_02B.BIN  // replaces 4152914d/775768
+    file[]: crc = fa0589b3; size =    368988; name = Dat\ST1A_02C.BIN  // replaces ae2b2844/370138
+    file[]: crc = 354b6121; size =    171024; name = Dat\ST1A_02D.BIN  // replaces fc1dfae9/172174
+    file[]: crc = 27442c06; size =   1064303; name = Dat\ST1B_00.BIN  // replaces 64b868b4/1067426
+    file[]: crc = 45341c2e; size =   1135423; name = Dat\ST1B_00B.BIN  // replaces 7ae76666/1138546
+    file[]: crc = fc47c976; size =    500976; name = Dat\ST1C.BIN  // replaces 252322a2/503763
+    file[]: crc = 5b97a1f3; size =    215323; name = Dat\ST1D.BIN  // replaces 788a388d/215499
+    file[]: crc = 12459cc2; size =    774262; name = Dat\ST1D_02.BIN  // replaces 68f7f3bf/774262
+    file[]: crc = a9d85463; size =     45607; name = Dat\SUB_KEY.BIN  // replaces 295c62ff/47619
+    file[]: crc = 38bc1796; size =     45607; name = Dat\SUB_WPN.BIN  // replaces 85f411f5/47619
+    file[]: crc = 0aba74d6; size =    136948; name = Dat\SUPPORT.BIN  // replaces 0b2a4794/588698
+    file[]: crc = ac8ad34a; size =    136948; name = Dat\SUPPORT2.BIN  // replaces e164b665/588698
+
+    file[]: crc = bac00391; size =   1489920; name = rockman.exe  // new file
+	
+    file[]: remove = MEGAMAN.EXE
+	
+	EXENAME = rockman
 	
 end
 
