@@ -4,7 +4,7 @@ Supported Games:
 |----------------|:----------:|-------:|-------:|
 |Dino Crisis|Windows 95|US|Not Compatible|
 |Dino Crisis 2|Windows 95|US|Not Compatible|
-|Mega Man Legends / Rockman DASH|Windows 95|US, JP|Playable (With Minor Issues)|
+|Mega Man Legends / Rockman DASH|Windows 95|US, CH, TW, KR, JP|Playable (With Minor Issues)|
 |Mega Man X / Rockman X|MS-DOS, Windows 95| US, JP|Playable (With Major Issues)|
 |Mega Man X3 / Rockman X3|Windows 95|US, EU, JP|Playable|
 |Mega Man X4 / Rockman X4|Windows 95|US, EU, JP, JP Demo|Playable|
